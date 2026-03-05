@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Draft a team charter covering mission, boundaries, and operating model." />
+  <title>Team Charter Draft</title>
+  <link rel="stylesheet" href="./assets/tool.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <a href="./">&larr; Back to Local Tools</a>
+      <span class="badge">Leadership</span>
+    </div>
+
+    <div class="card">
+      <h1 id="tool-title"></h1>
+      <p class="subtitle" id="tool-description"></p>
+      <div id="app"></div>
+    </div>
+
+    <div class="footer-note">Static browser utility for VPN-restricted environments (no installation required).</div>
+  </div>
+
+  <script>
+    window.TOOL_CONFIG = {"title": "Team Charter Draft", "description": "Draft a team charter covering mission, boundaries, and operating model.", "category": "Leadership", "type": "template", "fields": [{"id": "owner", "label": "Owner", "type": "text", "placeholder": "Name / team"}, {"id": "objective", "label": "Objective", "type": "text", "placeholder": "Desired outcome"}, {"id": "context", "label": "Context", "type": "textarea", "placeholder": "Situation and background"}, {"id": "impact", "label": "Business impact", "type": "textarea", "placeholder": "Who is impacted and how"}, {"id": "risks", "label": "Risks / concerns", "type": "textarea", "placeholder": "Top risks to track"}, {"id": "decision", "label": "Decision / request", "type": "textarea", "placeholder": "Decision needed from audience"}, {"id": "next_steps", "label": "Next steps", "type": "textarea", "placeholder": "Concrete actions and owners"}, {"id": "due_date", "label": "Target date", "type": "text", "placeholder": "YYYY-MM-DD or sprint/week"}], "template": "# Team Charter Draft\n\n## 1) Objective\n{{objective}}\n\n## 2) Context\n{{context}}\n\n## 3) Business impact\n{{impact}}\n\n## 4) Key risks\n{{risks}}\n\n## 5) Decision / request\n{{decision}}\n\n## 6) Next steps\n{{next_steps}}\n\n## 7) Ownership and target date\n- Owner: {{owner}}\n- Target date: {{due_date}}\n"};
+  </script>
+  <script src="./assets/tool-core.js"></script>
+</body>
+</html>
